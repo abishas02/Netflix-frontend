@@ -19,7 +19,7 @@ const Login = () => {
     setError('');
   
     try {
-      const response = await axios.post(`${backendUrl}/api/login`, { 
+      const response = await axios.post(`${backendUrl}api/login`, {
         email, 
         password 
       }, {
